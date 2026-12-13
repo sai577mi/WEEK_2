@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Registration</title>
+</head>
+<body>
+  <h1 align="center">EVENT SIGN-UP FORM</h1>
+  <form>
+    <fieldset>
+      <legend>Personal Details</legend>
+      <label for="name">Full Name:</label><br>
+      <input type="text" id="name" name="name" required aria-required="true" value="D.S.P.V.S.CHARAN"><br><br>
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" required aria-required="true" placeholder="name@example.com"><br><br>
+      <label for="dob">Date of Birth:</label><br>
+      <input type="date" id="dob" name="dob" required aria-required="true"><br><br>
+      <span>Gender:</span><br>
+      <input type="radio" id="Male" name="gender" value="Male" required checked> <label for="Male">Male</label>
+      <input type="radio" id="Female" name="gender" value="Female"> <label for="Female">Female</label>
+      <input type="radio" id="Other" name="gender" value="Other"> <label for="Other">Other</label>
+    </fieldset>
+    <fieldset>
+      <legend>Account Details</legend>
+      <label for="password">Password:</label><br>
+      <input type="password" id="password" name="password" required aria-required="true" minlength="6"><br><br>
+      <label for="confirm">Confirm Password:</label><br>
+      <input type="password" id="confirm" name="confirm" required aria-required="true" minlength="6"><br><br>
+    </fieldset>
+    <fieldset>
+      <legend>Skills</legend>
+      <input type="checkbox" id="C++" name="skills" value="C++"> <label for="C++">C++</label>
+      <input type="checkbox" id="Java" name="skills" value="Java" checked> <label for="Java">Java</label>
+      <input type="checkbox" id="React" name="skills" value="React" checked> <label for="React">React</label>
+      <input type="checkbox" id="SQL" name="skills" value="SQL"> <label for="SQL">SQL</label>
+    </fieldset>
+    <fieldset>
+      <legend>Other Details</legend>
+      <label for="country">Country:</label><br>
+      <select id="country" name="country" required aria-required="true">
+        <option value="">Select Country</option>
+        <option selected>India</option>
+        <option>Japan</option>
+        <option>Germany</option>
+      </select><br><br>
+      <label for="photo">Profile Photo:</label><br>
+      <input type="file" id="photo" name="photo" accept="image/*">
+    </fieldset>
+    <br>
+    <input type="submit" value="Sign Up">
+    <input type="reset" value="Clear">
+  </form>
+</body>
+</html>
